@@ -1,0 +1,543 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f5f7fb;
+    color: #1f2937;
+}
+
+
+/* =========================
+   MAIN PAGE
+========================= */
+
+.auth-page {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 35px;
+
+    background:
+        radial-gradient(
+            circle at 10% 20%,
+            #dbeafe 0,
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 90% 80%,
+            #ede9fe 0,
+            transparent 30%
+        ),
+        #f8fafc;
+}
+
+
+/* =========================
+   LOGIN CARD
+========================= */
+
+.login-card {
+    width: 100%;
+    max-width: 1050px;
+    min-height: 620px;
+
+    display: grid;
+    grid-template-columns: 45% 55%;
+
+    background: white;
+
+    border-radius: 26px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 25px 70px rgba(15, 23, 42, 0.12);
+}
+
+
+/* =========================
+   LEFT BRAND SECTION
+========================= */
+
+.brand-section {
+    padding: 55px 50px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #4338ca,
+            #4f46e5 50%,
+            #7c3aed
+        );
+
+    color: white;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+
+/* Decorative circles */
+
+.brand-section::before {
+    content: "";
+
+    position: absolute;
+
+    width: 280px;
+    height: 280px;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    right: -100px;
+    top: -80px;
+}
+
+.brand-section::after {
+    content: "";
+
+    position: absolute;
+
+    width: 220px;
+    height: 220px;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.06);
+
+    left: -100px;
+    bottom: -80px;
+}
+
+
+/* Logo */
+
+.brand-logo {
+    font-size: 30px;
+
+    font-weight: 750;
+
+    letter-spacing: -1px;
+
+    position: relative;
+
+    z-index: 2;
+}
+
+.brand-logo span {
+    color: #c4b5fd;
+}
+
+
+/* Heading */
+
+.brand-section h1 {
+    margin-top: 95px;
+
+    font-size: 34px;
+
+    line-height: 1.2;
+
+    letter-spacing: -1px;
+
+    position: relative;
+
+    z-index: 2;
+}
+
+
+/* Description */
+
+.brand-section > p {
+    margin-top: 22px;
+
+    max-width: 350px;
+
+    font-size: 15px;
+
+    line-height: 1.7;
+
+    color: #ddd6fe;
+
+    position: relative;
+
+    z-index: 2;
+}
+
+
+/* Features */
+
+.features {
+    margin-top: 40px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 18px;
+
+    font-size: 14px;
+
+    position: relative;
+
+    z-index: 2;
+}
+
+.features div {
+    color: #f5f3ff;
+}
+
+
+/* =========================
+   FORM SECTION
+========================= */
+
+.form-section {
+    padding: 65px 75px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+}
+
+
+/* Header */
+
+.form-header {
+    margin-bottom: 32px;
+}
+
+.welcome-icon {
+    display: block;
+
+    font-size: 25px;
+
+    margin-bottom: 10px;
+}
+
+.form-header h2 {
+    font-size: 30px;
+
+    color: #111827;
+
+    letter-spacing: -0.5px;
+}
+
+.form-header p {
+    margin-top: 8px;
+
+    color: #6b7280;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   INPUTS
+========================= */
+
+form {
+    width: 100%;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    color: #374151;
+}
+
+.input-group input {
+    width: 100%;
+
+    height: 50px;
+
+    padding: 0 15px;
+
+    border: 1px solid #e5e7eb;
+
+    border-radius: 10px;
+
+    background: #f9fafb;
+
+    color: #111827;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition: all 0.2s ease;
+}
+
+.input-group input::placeholder {
+    color: #9ca3af;
+}
+
+.input-group input:focus {
+    background: white;
+
+    border-color: #6366f1;
+
+    box-shadow:
+        0 0 0 4px rgba(99, 102, 241, 0.10);
+}
+
+
+/* =========================
+   FORM OPTIONS
+========================= */
+
+.form-options {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin: 4px 0 25px;
+
+    font-size: 12px;
+}
+
+.remember {
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    color: #6b7280;
+}
+
+.remember input {
+    accent-color: #4f46e5;
+}
+
+.form-options a {
+    color: #4f46e5;
+
+    text-decoration: none;
+
+    font-weight: 600;
+}
+
+.form-options a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+form button {
+    width: 100%;
+
+    height: 50px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #4f46e5,
+            #7c3aed
+        );
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 8px 20px rgba(79, 70, 229, 0.25);
+
+    transition: all 0.2s ease;
+}
+
+form button span {
+    margin-left: 10px;
+
+    font-size: 18px;
+}
+
+form button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 12px 25px rgba(79, 70, 229, 0.32);
+}
+
+
+/* =========================
+   DIVIDER
+========================= */
+
+.divider {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin: 28px 0 20px;
+
+    color: #9ca3af;
+
+    font-size: 10px;
+
+    font-weight: 600;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+
+    height: 1px;
+
+    background: #e5e7eb;
+
+    flex: 1;
+}
+
+
+/* =========================
+   REGISTER
+========================= */
+
+.register-text {
+    text-align: center;
+
+    color: #6b7280;
+
+    font-size: 13px;
+}
+
+.register-text a {
+    color: #4f46e5;
+
+    font-weight: 650;
+
+    text-decoration: none;
+}
+
+.register-text a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 850px) {
+
+    .auth-page {
+        padding: 20px;
+    }
+
+    .login-card {
+        grid-template-columns: 1fr;
+
+        max-width: 500px;
+    }
+
+    .brand-section {
+        padding: 35px;
+
+        min-height: 260px;
+    }
+
+    .brand-section h1 {
+        margin-top: 45px;
+
+        font-size: 27px;
+    }
+
+    .brand-section > p,
+    .features {
+        display: none;
+    }
+
+    .form-section {
+        padding: 45px 35px;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .auth-page {
+        padding: 10px;
+    }
+
+    .login-card {
+        border-radius: 18px;
+    }
+
+    .brand-section {
+        padding: 30px;
+    }
+
+    .form-section {
+        padding: 35px 25px;
+    }
+
+    .form-header h2 {
+        font-size: 25px;
+    }
+}
+.input-group select {
+    width: 100%;
+    height: 50px;
+
+    padding: 0 15px;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+
+    background: #f9fafb;
+
+    color: #374151;
+
+    font-size: 14px;
+
+    outline: none;
+
+    cursor: pointer;
+}
+
+.input-group select:focus {
+    background: white;
+
+    border-color: #6366f1;
+
+    box-shadow:
+        0 0 0 4px rgba(99, 102, 241, 0.10);
+}
